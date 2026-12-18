@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.key
+private_keys.json
+*_data.json
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*
+!data/.gitkeep
+.DS_Store
+docs/vendor/
+*.tmp
