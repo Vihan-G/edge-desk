@@ -5,6 +5,8 @@ check every trade against fixed risk limits, and explain each decision from thei
 
 Built for AgentVerse Winterhack (Fetch.ai), Finance track. **Testnet only. Not financial advice.**
 
+**[Watch the demo video](https://github.com/Vihan-G/edge-desk/releases/download/demo/edge-desk-demo.mp4)** (2:32, run locally, with a computer-generated voice)
+
 ## The agents
 
 | Agent | What you send | What you get | Address |
@@ -128,6 +130,8 @@ appear while the switch is on.
 
 ## Known limits
 
+- Chat through ASI:One has not been tested yet: the Agentverse mailboxes still have to be connected. The same
+  chat protocol has been tested locally with `scripts/e2e_chat.py`.
 - The Riverbit order test has not been run, because the API wallet was not authorised. The read-only
   findings are in [docs/riverbit-bug-report.md](docs/riverbit-bug-report.md).
 - News search (The GDELT Project) is often rate-limited. When it fails, the desk carries on with the RSS

@@ -11,8 +11,8 @@ on a real edge, and explains every decision.
 
 ## Short description
 
-Yes/no contracts look simple, but it is hard to tell whether 42 cents is cheap. Edge Desk answers that in an
-ASI:One chat. It scans live 1024EX testnet markets, prices coin contracts as digital options, and trades only
+Yes/no contracts look simple, but it is hard to tell whether 42 cents is cheap. Edge Desk answers that in
+chat. It scans live 1024EX testnet markets, prices coin contracts as digital options, and trades only
 when the edge is at least 0.07 after fees. Ask "why this trade" and it answers from its logs, including when
 the answer is "no trade, and here is the rule that stopped it".
 
@@ -46,6 +46,8 @@ answers, then pays 0.01 TEST FET per answer through the Fetch payment protocol.
   one hour on one coin, with fills assumed at the quoted testnet prices, so it is not evidence of profit.
 - On 47 finished Bitcoin 5-minute windows (188 prices), the Brier score was 0.161, against 0.250 for a coin
   flip. The sample is small, and it measures probabilities rather than profit.
+- The chat protocol works locally. Chat through ASI:One has not been tested yet, because the Agentverse mailboxes
+  still have to be connected.
 - No order has been placed on either testnet yet. Without exchange keys the desk makes paper trades against
   the live testnet order book.
 
@@ -63,5 +65,8 @@ Fair Odds.
 ## Links
 
 - GitHub: https://github.com/Vihan-G/edge-desk
-- Demo video (2 to 3 minutes): TODO
-- Agentverse profiles: TODO Edge Desk, TODO Fair Odds, TODO Risk Check
+- Demo video (2:32): https://github.com/Vihan-G/edge-desk/releases/download/demo/edge-desk-demo.mp4
+- Agent addresses (mailboxes not connected yet):
+  - Edge Desk: `agent1q0ez37hgga62arlls3xxpajtcjdjm3vmawht55sq4zlq0y3yddh5xzysh92`
+  - Fair Odds: `agent1q2873depwgttg0wvpp6utqea6ncmdvmpf9uhqxxa5r06ayq93l4h54872sp`
+  - Risk Check: `agent1q22gjwrmx2qxa0ktwsze7utvlrhp9azml9zz27uq248gk5f7px2927geq5a`
