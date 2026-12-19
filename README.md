@@ -112,16 +112,16 @@ real one.
 .venv/bin/python -m edge_desk.tape replay                # rerun the desk on the recording
 ```
 
-Replay needs a recording first. It uses no keys and no network, and it obeys the kill switch, so no trades
+A 12-minute recording is included in `demo/`. Replay uses no keys and no network, and it obeys the kill switch, so no trades
 appear while the switch is on.
 
 ## Results so far
 
 - Live scans on December 18 covered about 635 markets, priced 6 or 7 of them and took roughly 10 to 20 seconds.
-  Most made **no trade**, because nothing had an edge of at least 0.07. The desk is meant to sit out when
-  prices look fair.
-- Its first live trade was a **paper** trade: 22 NO at 0.22 on a Bitcoin 5-minute window, with an edge of
-  0.082 after fees and a 20 USDC paper hedge. One trade says nothing about profit.
+  In one hour it ran 66 scans and 55 made **no trade**. The desk is meant to sit out when prices look fair.
+- The other 11 scans each opened a **paper** trade. By 4:36 PM PT, 9 had settled: 7 won, 2 lost, +64.16 USDC on
+  paper. That is one hour on one coin, with fills assumed at the quoted testnet prices, so it is not evidence
+  of profit.
 - On 47 finished Bitcoin 5-minute windows (188 prices), the pricer's Brier score was **0.161**. A coin flip
   scores 0.250 and lower is better. This is a small sample with four prices per window. It measures the
   probabilities, not trading profit.

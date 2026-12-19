@@ -35,3 +35,10 @@ Film the terminal instead. This uses the same chat protocol on your machine:
 ```
 
 This covers Edge Desk only. Say "running locally" in the voiceover, and do not present it as an ASI:One chat.
+
+To show trades for certain, replay the recording in `demo/`. It takes a few seconds and opens 3 paper trades. Say
+that it is a replay of recorded testnet data:
+
+```bash
+.venv/bin/python -m edge_desk.tape replay
+```

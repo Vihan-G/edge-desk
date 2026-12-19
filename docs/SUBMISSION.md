@@ -40,9 +40,10 @@ answers, then pays 0.01 TEST FET per answer through the Fetch payment protocol.
 
 ## Results, stated plainly
 
-- Live scans on December 18 covered about 635 markets, priced 6 or 7 and took roughly 10 to 20 seconds. Most made
-  no trade, because nothing cleared the bar.
-- The first live trade was a paper trade with an edge of 0.082 after fees. One trade says nothing about profit.
+- Live scans on December 18 covered about 635 markets, priced 6 or 7 and took roughly 10 to 20 seconds. In one
+  hour, 55 of 66 scans made no trade, because nothing cleared the bar.
+- The other 11 each opened a paper trade. By 4:36 PM PT, 9 had settled: 7 won, 2 lost, +64.16 USDC on paper. That is
+  one hour on one coin, with fills assumed at the quoted testnet prices, so it is not evidence of profit.
 - On 47 finished Bitcoin 5-minute windows (188 prices), the Brier score was 0.161, against 0.250 for a coin
   flip. The sample is small, and it measures probabilities rather than profit.
 - No order has been placed on either testnet yet. Without exchange keys the desk makes paper trades against
