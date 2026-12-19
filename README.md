@@ -5,7 +5,7 @@ check every trade against fixed risk limits, and explain each decision from thei
 
 Built for AgentVerse Winterhack (Fetch.ai), Finance track. **Testnet only. Not financial advice.**
 
-**[Watch the demo video](https://github.com/Vihan-G/edge-desk/releases/download/demo/edge-desk-demo.mp4)** (2:32, run locally, with a computer-generated voice)
+**[Watch the demo video](https://github.com/Vihan-G/edge-desk/releases/download/demo/edge-desk-demo.mp4)** (2:39, animated, with a computer-generated voice)
 
 ## The agents
 

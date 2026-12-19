@@ -65,7 +65,7 @@ Fair Odds.
 ## Links
 
 - GitHub: https://github.com/Vihan-G/edge-desk
-- Demo video (2:32): https://github.com/Vihan-G/edge-desk/releases/download/demo/edge-desk-demo.mp4
+- Demo video (2:39): https://github.com/Vihan-G/edge-desk/releases/download/demo/edge-desk-demo.mp4
 - Agent addresses (mailboxes not connected yet):
   - Edge Desk: `agent1q0ez37hgga62arlls3xxpajtcjdjm3vmawht55sq4zlq0y3yddh5xzysh92`
   - Fair Odds: `agent1q2873depwgttg0wvpp6utqea6ncmdvmpf9uhqxxa5r06ayq93l4h54872sp`
